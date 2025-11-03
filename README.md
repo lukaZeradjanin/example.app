@@ -14,7 +14,7 @@ With a clean interface, you can quickly add, update, or remove tasks.
 
 ## 🛠️ Technologies
 - HTML, CSS,JavaScript,PHP,SQL,LARAVEL
-*(or replace with the actual technologies you used, e.g., JSP, Java, MySQL...)*
+
 
 ## 📦 How to Run
 1. Clone the repository:
